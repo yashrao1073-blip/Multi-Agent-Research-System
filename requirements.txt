@@ -1,0 +1,5 @@
+langgraph
+langchain-ollama
+pydantic
+streamlit
+python-dotenv
